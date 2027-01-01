@@ -1,7 +1,8 @@
-name: Sync Lumora installer
+name: Sync Lumora installers
 
-# Copies Lumora's newest released Windows installer from the main branch of
-# github.com/vipinkmz1997/lumora into windows/. Builds on other branches are never copied.
+# Copies Lumora's newest released Windows files (the installer and, once Lumora's main branch
+# builds it, the portable app) from the main branch of github.com/vipinkmz1997/lumora into
+# windows/. Builds on other branches are never copied.
 on:
   schedule:
     - cron: '23 */6 * * *'
@@ -24,42 +25,35 @@ jobs:
         with:
           lfs: false
 
-      - name: Check Lumora's main branch for a new installer
-        id: check
+      - name: Copy any new Lumora files from Lumora main
         run: |
           set -euo pipefail
           git clone --depth 1 --branch main https://github.com/vipinkmz1997/lumora /tmp/lumora
           ver=$(sed -n 's/^Lumora \([0-9][0-9.]*\)$/\1/p' /tmp/lumora/installer/VERSION.txt | head -1)
           if ! [[ "$ver" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "No version found"; exit 1; fi
-          oid=$(sed -n 's/^oid sha256:\([0-9a-f]\{64\}\)$/\1/p' /tmp/lumora/installer/Lumora-Setup.exe)
-          have=""
-          for f in windows/Lumora-Setup-*.exe; do
-            [ -e "$f" ] && have="$have $(sed -n 's/^oid sha256:\([0-9a-f]\{64\}\)$/\1/p' "$f")"
-          done
-          echo "main has $ver ($oid); this repo has:$have"
-          if [ -n "$oid" ] && [[ " $have " == *" $oid "* ]]; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-          echo "version=$ver" >> "$GITHUB_OUTPUT"
-
-      - name: Copy the new installer
-        if: steps.check.outputs.changed == 'true'
-        run: |
-          set -euo pipefail
-          ver='${{ steps.check.outputs.version }}'
+          oidof() { sed -n 's/^oid sha256:\([0-9a-f]\{64\}\)$/\1/p' "$1" 2>/dev/null || true; }
           git lfs install --local
-          (cd /tmp/lumora && export GIT_LFS_SKIP_SMUDGE=0 && git lfs install --local && git lfs pull --include "installer/Lumora-Setup.exe")
-          exe=/tmp/lumora/installer/Lumora-Setup.exe
-          # Must be a real Windows program, not a pointer file.
-          [ "$(head -c 2 "$exe")" = "MZ" ] && [ "$(stat -c %s "$exe")" -gt 10000000 ]
-          git rm -q --ignore-unmatch windows/Lumora-Setup-*.exe
-          cp "$exe" "windows/Lumora-Setup-$ver.exe"
-          git add "windows/Lumora-Setup-$ver.exe"
+          changed=0
+          for kind in Setup Portable; do
+            src="/tmp/lumora/installer/Lumora-$kind.exe"
+            [ -e "$src" ] || { echo "Lumora main has no $kind file yet"; continue; }
+            oid=$(oidof "$src")
+            have=""
+            for f in windows/Lumora-$kind-*.exe; do [ -e "$f" ] && have="$have $(oidof "$f")"; done
+            echo "$kind: main has $ver ($oid); this repo has:$have"
+            if [ -n "$oid" ] && [[ " $have " == *" $oid "* ]]; then continue; fi
+            (cd /tmp/lumora && export GIT_LFS_SKIP_SMUDGE=0 && git lfs install --local && git lfs pull --include "installer/Lumora-$kind.exe")
+            # Must be a real Windows program, not a pointer file.
+            [ "$(head -c 2 "$src")" = "MZ" ] && [ "$(stat -c %s "$src")" -gt 10000000 ]
+            git rm -q --ignore-unmatch windows/Lumora-$kind-*.exe
+            cp "$src" "windows/Lumora-$kind-$ver.exe"
+            git add "windows/Lumora-$kind-$ver.exe"
+            changed=1
+          done
+          [ "$changed" = 1 ] || { echo "Nothing new"; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update Lumora installer to $ver from Lumora main"
+          git commit -m "Update Lumora to $ver from Lumora main"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 10
