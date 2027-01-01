@@ -1,0 +1,2 @@
+333c635d5ed5252785dbcfdba8c23a003e11eec48ec6e14127cf42de19e084cf  PCHealthAssistant-0.1.0-portable.zip
+313cc0f270ee07d0cc6292f8d745e4e2a4f700f17d179c9e51b2ace6410c7311  PCHealthAssistant-Setup-0.1.0.exe
