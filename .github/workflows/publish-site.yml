@@ -9,7 +9,7 @@ on:
   # Pushes made by other workflows (like the Lumora sync) don't start this one,
   # so also rebuild after them and once a day.
   workflow_run:
-    workflows: ['Sync Lumora installer']
+    workflows: ['Sync Lumora installers']
     types: [completed]
   schedule:
     - cron: '41 3 * * *'

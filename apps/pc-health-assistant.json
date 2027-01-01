@@ -2,9 +2,8 @@
   "name": "PC Health Assistant",
   "tagline": "A lightweight, private Windows maintenance app.",
   "description": "See your PC's health at a glance, clean junk, find duplicates and large files, manage startup apps and installed software, and check drives, battery, network and Windows security.\n\nWorks fully offline. Nothing is removed until you confirm, and removals go to the Recycle Bin or quarantine.",
-  "status": "coming-soon",
   "color": "#3B6FE0",
-  "order": 3,
+  "order": 4,
   "version": "0.1.0",
   "filePrefix": "PCHealthAssistant",
   "requirements": {

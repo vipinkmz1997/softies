@@ -4,7 +4,7 @@
   "description": "Press Alt+Space, type a few letters and press Enter to open any app, folder, file or setting without the mouse.\n\nPrivate by design: no network connections, encrypted history (Windows DPAPI), secrets like `.env` files and keys are never indexed, and no keylogging. Portable, so no install and no admin rights are needed.",
   "status": "coming-soon",
   "color": "#7C3AED",
-  "order": 4,
+  "order": 5,
   "version": "0.2",
   "filePrefix": "Glide",
   "requirements": {

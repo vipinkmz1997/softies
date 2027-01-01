@@ -1,0 +1,63 @@
+{
+  "name": "Cadence",
+  "tagline": "A smooth player for the music already on your phone and PC.",
+  "description": "Cadence finds your songs, tidies their names and covers, and plays them gaplessly, with no account and no streaming.",
+  "color": "#4D7C0F",
+  "order": 3,
+  "filePrefix": "Cadence",
+  "requirements": {
+    "android": "Android 7.0 or newer",
+    "windows": "Windows, 64-bit"
+  },
+  "features": [
+    {
+      "title": "Finds your music",
+      "text": "Uses Android's media list on phones, and the folders you choose on Windows."
+    },
+    {
+      "title": "Tidy names and covers",
+      "text": "Looked up from MusicBrainz or Apple search."
+    },
+    {
+      "title": "Gapless playback",
+      "text": "With a drag-and-swipe queue, playlists and a Loved list."
+    },
+    {
+      "title": "Languages",
+      "text": "Detects each song's language and lets you filter by it."
+    },
+    {
+      "title": "Saves fixes into your files",
+      "text": "Writes corrected details into MP3, FLAC and M4A files."
+    },
+    {
+      "title": "Trim songs",
+      "text": "Trim at the same quality."
+    },
+    {
+      "title": "Cadence Link",
+      "text": "Play phone music on your PC and back over Wi-Fi, with time-limited QR share links."
+    },
+    {
+      "title": "YouTube search",
+      "text": "Search YouTube, with an optional free API key for in-app results."
+    }
+  ],
+  "install": {
+    "android": [
+      "Uninstall any older Cadence first.",
+      "Download the APK above, open it, and allow installs if Android asks.",
+      "Allow music access on first launch."
+    ],
+    "windows": [
+      "Run the installer. It isn't code-signed yet, so if SmartScreen warns you, click More info, then Run anyway.",
+      "Or unzip the portable build and run `cadence.exe`.",
+      "Pick your music folders on first launch."
+    ]
+  },
+  "usage": [
+    "Open Cadence and let it find your music.",
+    "Play songs, build a queue by dragging and swiping, and add favourites to Loved.",
+    "To use YouTube search inside the app, add your free API key in Settings."
+  ]
+}

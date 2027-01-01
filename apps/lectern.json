@@ -4,7 +4,7 @@
   "description": "Record, go back over a bad line and record it again, then trim, delete, change pitch and tone, and save with just a name. Recordings are saved as WAV files in `Documents\\Lectern Recordings`.",
   "status": "coming-soon",
   "color": "#B45309",
-  "order": 5,
+  "order": 6,
   "filePrefix": "Lectern",
   "requirements": {
     "windows": "Windows, 64-bit, with a microphone"
