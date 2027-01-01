@@ -1,0 +1,18 @@
+{
+  "name": "My App",
+  "tagline": "One sentence on what it does.",
+  "description": "A short paragraph.",
+  "status": "coming-soon",
+  "color": "#3D2FD6",
+  "filePrefix": "MyApp",
+  "requirements": {
+    "windows": "Windows 10 or 11"
+  },
+  "features": [
+    { "title": "Feature name", "text": "What it lets you do." }
+  ],
+  "install": {
+    "windows": ["Download the installer above.", "Run it."]
+  },
+  "usage": ["Open the app.", "Do the main thing."]
+}

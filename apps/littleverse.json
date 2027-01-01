@@ -1,0 +1,40 @@
+{
+  "name": "LittleVerse",
+  "tagline": "A free, offline parenting app that guides a child's growth from age 1 to 18 with simple daily steps.",
+  "description": "All data is saved only on your own device. There is no account and no server.",
+  "color": "#E0567F",
+  "order": 6,
+  "web": "https://vipinkmz1997.github.io/littleverse/",
+  "features": [
+    {
+      "title": "A plan for today",
+      "text": "A step-by-step plan for the day."
+    },
+    {
+      "title": "Whole-day food guide",
+      "text": "Indian-friendly meals by age and diet."
+    },
+    {
+      "title": "239 activities",
+      "text": "Spread across six age stages."
+    },
+    {
+      "title": "Book picks",
+      "text": "Each with a reason it was chosen."
+    },
+    {
+      "title": "Private by design",
+      "text": "Everything stays on your device, with no account or server."
+    }
+  ],
+  "install": {
+    "web": [
+      "Open the app in Chrome on your phone.",
+      "Tap Add to Home screen. It then works offline."
+    ]
+  },
+  "usage": [
+    "Set up your child's name, birth month, interests and family diet.",
+    "Follow the Today tab."
+  ]
+}

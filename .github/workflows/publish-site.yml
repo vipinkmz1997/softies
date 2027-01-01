@@ -1,0 +1,46 @@
+name: Publish site
+
+# Rebuilds the GitHub Pages site (the gh-pages branch) whenever the site,
+# an app entry or an installer changes on main. Installers are not copied:
+# the site links to them on main.
+on:
+  push:
+    branches: [main]
+  # Pushes made by other workflows (like the Lumora sync) don't start this one,
+  # so also rebuild after them and once a day.
+  workflow_run:
+    workflows: ['Sync Lumora installer']
+    types: [completed]
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main without downloading large installers
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          lfs: false
+
+      - name: Build the site
+        run: python3 scripts/build_catalog.py "$RUNNER_TEMP/site"
+
+      - name: Push to gh-pages
+        run: |
+          cd "$RUNNER_TEMP/site"
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish site from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

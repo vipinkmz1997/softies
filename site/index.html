@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Softies | Apps to download</title>
+  <meta name="description" content="Download the Softies apps for Windows, macOS, Linux and Android, with install and how-to guides for each.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/config.js"></script>
+  <script type="module" src="assets/home.js"></script>
+</head>
+<body class="page-home">
+  <a class="skip" href="#apps">Skip to the apps</a>
+  <header class="home-hero">
+    <div class="wrap">
+      <p class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></p>
+      <h1 class="wordmark">Softies</h1>
+      <p class="lede">Apps built here, ready to install. Pick your device and each app shows the right download.</p>
+      <div class="hero-picker">
+        <p class="picker-label" id="picker-label">I'm on</p>
+        <div id="picker-slot"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="apps" class="wrap">
+    <div class="list-head">
+      <h2>All apps</h2>
+      <p id="summary" class="summary" aria-live="polite"></p>
+    </div>
+    <ul id="app-list" class="app-list" aria-busy="true">
+      <li class="loading">Loading apps</li>
+    </ul>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Files are served from the <a id="repo-link" href="https://github.com/vipinkmz1997/softies">softies repository</a> on GitHub.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var c = window.SOFTIES_CONFIG || {};
+      if (c.owner && c.repo) document.getElementById('repo-link').href = 'https://github.com/' + c.owner + '/' + c.repo;
+    })();
+  </script>
+</body>
+</html>

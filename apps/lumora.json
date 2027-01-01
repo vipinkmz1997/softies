@@ -1,0 +1,55 @@
+{
+  "name": "Lumora",
+  "tagline": "Your own movie and TV folders as a polished, streaming-style library that works fully offline.",
+  "color": "#C2185B",
+  "order": 2,
+  "filePrefix": "Lumora",
+  "requirements": {
+    "windows": "Windows"
+  },
+  "features": [
+    {
+      "title": "A library that looks the part",
+      "text": "Home screen rows with a moving hero preview, hover cards and details pages."
+    },
+    {
+      "title": "Plays almost any format",
+      "text": "With subtitles, audio track choice and seek thumbnails."
+    },
+    {
+      "title": "Continue Watching and My List",
+      "text": "Progress is kept even when files are moved or renamed."
+    },
+    {
+      "title": "Profiles",
+      "text": "Including kids profiles limited to chosen folders, with optional 4-digit PIN locks."
+    },
+    {
+      "title": "Skip intro and Skip recap",
+      "text": "Jump straight to the episode."
+    },
+    {
+      "title": "Watch on other devices",
+      "text": "Use a phone, tablet or TV browser over home Wi-Fi with a one-time pairing code. Off by default."
+    },
+    {
+      "title": "Backup and restore",
+      "text": "Keep your library settings safe."
+    },
+    {
+      "title": "Optional posters",
+      "text": "Fetch posters from TMDB with your own free key."
+    }
+  ],
+  "install": {
+    "windows": [
+      "Download the Setup file above and run it. Prefer no install? Download the Portable file and run it instead.",
+      "Lumora isn't signed yet, so Windows may warn you: click More info, then Run anyway."
+    ]
+  },
+  "usage": [
+    "Pick or create a profile.",
+    "Click Add folder and choose your video folders. Lumora sorts films and series itself.",
+    "To watch on another device, open Settings > Watch on other devices, turn it on and open the address shown on the phone or TV."
+  ]
+}

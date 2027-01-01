@@ -1,0 +1,55 @@
+{
+  "name": "PC Health Assistant",
+  "tagline": "A lightweight, private Windows maintenance app.",
+  "description": "See your PC's health at a glance, clean junk, find duplicates and large files, manage startup apps and installed software, and check drives, battery, network and Windows security.\n\nWorks fully offline. Nothing is removed until you confirm, and removals go to the Recycle Bin or quarantine.",
+  "status": "coming-soon",
+  "color": "#3B6FE0",
+  "order": 3,
+  "version": "0.1.0",
+  "filePrefix": "PCHealthAssistant",
+  "requirements": {
+    "windows": "Windows 10 or 11"
+  },
+  "features": [
+    {
+      "title": "Dashboard",
+      "text": "An explainable health score, live CPU and memory charts, and one-click Scan My PC."
+    },
+    {
+      "title": "Storage Analyzer",
+      "text": "A treemap you can drill down into."
+    },
+    {
+      "title": "Duplicate Finder",
+      "text": "Exact duplicates, plus similar photos, documents and videos."
+    },
+    {
+      "title": "Junk Cleaner and Browser Cleaner",
+      "text": "Saved passwords, cookies and history are protected."
+    },
+    {
+      "title": "Startup Manager and Software Manager",
+      "text": "Control what starts with Windows and what is installed."
+    },
+    {
+      "title": "More tools",
+      "text": "Large Files finder, RAM Monitor, Disk Health (SMART), Speed Optimizer and Windows Maintenance."
+    },
+    {
+      "title": "Small and private",
+      "text": "A single native app of about 10 MB, with no telemetry and no account."
+    }
+  ],
+  "install": {
+    "windows": [
+      "Download the Windows installer above.",
+      "Run it. The app isn't code-signed yet, so Windows SmartScreen shows a warning: click More info, then Run anyway.",
+      "Prefer no install? Download the portable zip instead, unzip it and run the app."
+    ]
+  },
+  "usage": [
+    "Open the app and click Scan My PC on the Dashboard.",
+    "Review each section's findings.",
+    "Confirm what to clean. Nothing is removed until you do."
+  ]
+}

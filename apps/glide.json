@@ -1,0 +1,60 @@
+{
+  "name": "Glide",
+  "tagline": "A keyboard-first launcher for Windows.",
+  "description": "Press Alt+Space, type a few letters and press Enter to open any app, folder, file or setting without the mouse.\n\nPrivate by design: no network connections, encrypted history (Windows DPAPI), secrets like `.env` files and keys are never indexed, and no keylogging. Portable, so no install and no admin rights are needed.",
+  "status": "coming-soon",
+  "color": "#7C3AED",
+  "order": 4,
+  "version": "0.2",
+  "filePrefix": "Glide",
+  "requirements": {
+    "windows": "Windows, no admin rights needed"
+  },
+  "features": [
+    {
+      "title": "Fuzzy search that learns",
+      "text": "Finds what you mean from a few letters and learns what you open. Junk and temp files stay out, and recent items come from Windows."
+    },
+    {
+      "title": "Type filters",
+      "text": "Narrow to apps, folders, docs, images, videos or music with Ctrl+Tab, or with words like `video goa`."
+    },
+    {
+      "title": "Folders without the mouse",
+      "text": "Tab dives into a folder. Teleport opens folders in the Explorer window in front, and Dialog Assist jumps Save and Open dialogs to a folder."
+    },
+    {
+      "title": "Workspaces",
+      "text": "Reopen a set of folders, apps and sites in place."
+    },
+    {
+      "title": "Window switcher",
+      "text": "Switch windows, including Explorer tabs, with `<` or Alt+`."
+    },
+    {
+      "title": "Whole-drive search",
+      "text": "Search every file through Everything with `/`."
+    },
+    {
+      "title": "File actions with undo",
+      "text": "Move, copy, rename and zip from the keyboard."
+    },
+    {
+      "title": "Built-in helpers",
+      "text": "Snippets (`!add`), calculator (`=`), run command (`>`) and web search (`?`)."
+    }
+  ],
+  "install": {
+    "windows": [
+      "Download Glide above.",
+      "Right-click the zip, choose Extract All, then run `Glide.exe`.",
+      "If SmartScreen warns you, click More info, then Run anyway (the app isn't code-signed yet).",
+      "Press Alt+Space. Type `start with windows` to launch Glide whenever you sign in."
+    ]
+  },
+  "usage": [
+    "Press Alt+Space and start typing to search.",
+    "Move through results with the arrow keys.",
+    "Press Enter to open, Ctrl+K for more actions, or Esc to close."
+  ]
+}

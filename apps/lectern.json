@@ -1,0 +1,52 @@
+{
+  "name": "Lectern",
+  "tagline": "A calm voice recorder for Windows.",
+  "description": "Record, go back over a bad line and record it again, then trim, delete, change pitch and tone, and save with just a name. Recordings are saved as WAV files in `Documents\\Lectern Recordings`.",
+  "status": "coming-soon",
+  "color": "#B45309",
+  "order": 5,
+  "filePrefix": "Lectern",
+  "requirements": {
+    "windows": "Windows, 64-bit, with a microphone"
+  },
+  "features": [
+    {
+      "title": "Seek-back re-record",
+      "text": "Back 5 s, or a click on the waveform, marks a point. Recording resumes from there and the rest is cut."
+    },
+    {
+      "title": "Editor",
+      "text": "Trim to a selection, delete a selection, undo and zoom."
+    },
+    {
+      "title": "Pitch and tone",
+      "text": "Shift pitch in semitones without changing speed, with tone presets plus bass, presence and treble."
+    },
+    {
+      "title": "Save with a name",
+      "text": "Type a name and press Enter, and a fresh recording screen comes back."
+    },
+    {
+      "title": "Mini mode",
+      "text": "A tiny always-on-top bar with record, pause, go back and finish, which doesn't steal focus."
+    },
+    {
+      "title": "Global shortcuts",
+      "text": "Ctrl+Alt+R record or pause, Ctrl+Alt+T go back, Ctrl+Alt+S finish, Ctrl+Alt+M mini mode."
+    }
+  ],
+  "install": {
+    "windows": [
+      "Download the Windows zip above and unzip it.",
+      "Open the `Lectern-win32-x64` folder and double-click `Lectern.exe`.",
+      "If Windows says Windows protected your PC (the app isn't signed), choose More info, then Run anyway.",
+      "Allow microphone access. If nothing records, turn on Settings > Privacy & security > Microphone > Let desktop apps access your microphone."
+    ]
+  },
+  "usage": [
+    "Press R to record.",
+    "Press Backspace to go back over a bad line and record it again.",
+    "Press Enter to finish and open the editor.",
+    "Press Enter again to save."
+  ]
+}
