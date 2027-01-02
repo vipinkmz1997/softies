@@ -1,0 +1,512 @@
+{
+ "metas": [
+  [
+   "cadence",
+   {
+    "name": "Cadence",
+    "tagline": "A smooth player for the music already on your phone and PC.",
+    "description": "Cadence finds your songs, tidies their names and covers, and plays them gaplessly, with no account and no streaming.",
+    "color": "#4D7C0F",
+    "order": 3,
+    "filePrefix": "Cadence",
+    "requirements": {
+     "android": "Android 7.0 or newer",
+     "windows": "Windows, 64-bit"
+    },
+    "features": [
+     {
+      "title": "Finds your music",
+      "text": "Uses Android's media list on phones, and the folders you choose on Windows."
+     },
+     {
+      "title": "Tidy names and covers",
+      "text": "Looked up from MusicBrainz or Apple search."
+     },
+     {
+      "title": "Gapless playback",
+      "text": "With a drag-and-swipe queue, playlists and a Loved list."
+     },
+     {
+      "title": "Languages",
+      "text": "Detects each song's language and lets you filter by it."
+     },
+     {
+      "title": "Saves fixes into your files",
+      "text": "Writes corrected details into MP3, FLAC and M4A files."
+     },
+     {
+      "title": "Trim songs",
+      "text": "Trim at the same quality."
+     },
+     {
+      "title": "Cadence Link",
+      "text": "Play phone music on your PC and back over Wi-Fi, with time-limited QR share links."
+     },
+     {
+      "title": "YouTube search",
+      "text": "Search YouTube, with an optional free API key for in-app results."
+     }
+    ],
+    "install": {
+     "android": [
+      "Uninstall any older Cadence first.",
+      "Download the APK above, open it, and allow installs if Android asks.",
+      "Allow music access on first launch."
+     ],
+     "windows": [
+      "Run the installer. It isn't code-signed yet, so if SmartScreen warns you, click More info, then Run anyway.",
+      "Or unzip the portable build and run `cadence.exe`.",
+      "Pick your music folders on first launch."
+     ]
+    },
+    "usage": [
+     "Open Cadence and let it find your music.",
+     "Play songs, build a queue by dragging and swiping, and add favourites to Loved.",
+     "To use YouTube search inside the app, add your free API key in Settings."
+    ]
+   }
+  ],
+  [
+   "glide",
+   {
+    "name": "Glide",
+    "tagline": "A keyboard-first launcher for Windows.",
+    "description": "Press Alt+Space, type a few letters and press Enter to open any app, folder, file or setting without the mouse.\n\nPrivate by design: no network connections, encrypted history (Windows DPAPI), secrets like `.env` files and keys are never indexed, and no keylogging. Portable, so no install and no admin rights are needed.",
+    "status": "coming-soon",
+    "color": "#7C3AED",
+    "order": 5,
+    "version": "0.2",
+    "filePrefix": "Glide",
+    "requirements": {
+     "windows": "Windows, no admin rights needed"
+    },
+    "features": [
+     {
+      "title": "Fuzzy search that learns",
+      "text": "Finds what you mean from a few letters and learns what you open. Junk and temp files stay out, and recent items come from Windows."
+     },
+     {
+      "title": "Type filters",
+      "text": "Narrow to apps, folders, docs, images, videos or music with Ctrl+Tab, or with words like `video goa`."
+     },
+     {
+      "title": "Folders without the mouse",
+      "text": "Tab dives into a folder. Teleport opens folders in the Explorer window in front, and Dialog Assist jumps Save and Open dialogs to a folder."
+     },
+     {
+      "title": "Workspaces",
+      "text": "Reopen a set of folders, apps and sites in place."
+     },
+     {
+      "title": "Window switcher",
+      "text": "Switch windows, including Explorer tabs, with `<` or Alt+`."
+     },
+     {
+      "title": "Whole-drive search",
+      "text": "Search every file through Everything with `/`."
+     },
+     {
+      "title": "File actions with undo",
+      "text": "Move, copy, rename and zip from the keyboard."
+     },
+     {
+      "title": "Built-in helpers",
+      "text": "Snippets (`!add`), calculator (`=`), run command (`>`) and web search (`?`)."
+     }
+    ],
+    "install": {
+     "windows": [
+      "Download Glide above.",
+      "Right-click the zip, choose Extract All, then run `Glide.exe`.",
+      "If SmartScreen warns you, click More info, then Run anyway (the app isn't code-signed yet).",
+      "Press Alt+Space. Type `start with windows` to launch Glide whenever you sign in."
+     ]
+    },
+    "usage": [
+     "Press Alt+Space and start typing to search.",
+     "Move through results with the arrow keys.",
+     "Press Enter to open, Ctrl+K for more actions, or Esc to close."
+    ]
+   }
+  ],
+  [
+   "littleverse",
+   {
+    "name": "LittleVerse",
+    "tagline": "A free, offline parenting app that guides a child's growth from age 1 to 18 with simple daily steps.",
+    "description": "All data is saved only on your own device. There is no account and no server.",
+    "color": "#E0567F",
+    "order": 7,
+    "web": "https://vipinkmz1997.github.io/littleverse/",
+    "features": [
+     {
+      "title": "A plan for today",
+      "text": "A step-by-step plan for the day."
+     },
+     {
+      "title": "Whole-day food guide",
+      "text": "Indian-friendly meals by age and diet."
+     },
+     {
+      "title": "239 activities",
+      "text": "Spread across six age stages."
+     },
+     {
+      "title": "Book picks",
+      "text": "Each with a reason it was chosen."
+     },
+     {
+      "title": "Private by design",
+      "text": "Everything stays on your device, with no account or server."
+     }
+    ],
+    "install": {
+     "web": [
+      "Open the app in Chrome on your phone.",
+      "Tap Add to Home screen. It then works offline."
+     ]
+    },
+    "usage": [
+     "Set up your child's name, birth month, interests and family diet.",
+     "Follow the Today tab."
+    ]
+   }
+  ],
+  [
+   "lumora",
+   {
+    "name": "Lumora",
+    "tagline": "Your own movie and TV folders as a polished, streaming-style library that works fully offline.",
+    "color": "#C2185B",
+    "order": 2,
+    "filePrefix": "Lumora",
+    "requirements": {
+     "windows": "Windows"
+    },
+    "features": [
+     {
+      "title": "A library that looks the part",
+      "text": "Home screen rows with a moving hero preview, hover cards and details pages."
+     },
+     {
+      "title": "Plays almost any format",
+      "text": "With subtitles, audio track choice and seek thumbnails."
+     },
+     {
+      "title": "Continue Watching and My List",
+      "text": "Progress is kept even when files are moved or renamed."
+     },
+     {
+      "title": "Profiles",
+      "text": "Including kids profiles limited to chosen folders, with optional 4-digit PIN locks."
+     },
+     {
+      "title": "Skip intro and Skip recap",
+      "text": "Jump straight to the episode."
+     },
+     {
+      "title": "Watch on other devices",
+      "text": "Use a phone, tablet or TV browser over home Wi-Fi with a one-time pairing code. Off by default."
+     },
+     {
+      "title": "Backup and restore",
+      "text": "Keep your library settings safe."
+     },
+     {
+      "title": "Optional posters",
+      "text": "Fetch posters from TMDB with your own free key."
+     }
+    ],
+    "install": {
+     "windows": [
+      "Download the Setup file above and run it. Prefer no install? Download the Portable file and run it instead.",
+      "Lumora isn't signed yet, so Windows may warn you: click More info, then Run anyway."
+     ]
+    },
+    "usage": [
+     "Pick or create a profile.",
+     "Click Add folder and choose your video folders. Lumora sorts films and series itself.",
+     "To watch on another device, open Settings > Watch on other devices, turn it on and open the address shown on the phone or TV."
+    ]
+   }
+  ],
+  [
+   "nearbox",
+   {
+    "name": "Nearbox",
+    "tagline": "Send files between your Windows PC and your Android phone over Wi-Fi.",
+    "description": "Files go straight from one device to the other, encrypted, with no internet, no cloud and no account.",
+    "color": "#0E9F9A",
+    "order": 1,
+    "filePrefix": "Nearbox",
+    "requirements": {
+     "windows": "Windows 10 (21H2 or newer) or Windows 11, 64-bit",
+     "android": "Android 10 or newer"
+    },
+    "features": [
+     {
+      "title": "Fast, private file sharing",
+      "text": "Send files and whole folders PC to phone, phone to PC, or phone to phone. Everything is encrypted and checked when it arrives."
+     },
+     {
+      "title": "Picks up where it stopped",
+      "text": "If the Wi-Fi drops mid-transfer, Nearbox reconnects and carries on from where it left off. You can also pause and resume."
+     },
+     {
+      "title": "Send to several devices at once",
+      "text": "Each device gets its own copy, progress bar and Accept."
+     },
+     {
+      "title": "Share from anywhere",
+      "text": "Use Share in any Android app, or right-click in Windows Explorer and choose Send with Nearbox."
+     },
+     {
+      "title": "Send text",
+      "text": "Links and notes land on the other device's clipboard."
+     },
+     {
+      "title": "Trusted devices",
+      "text": "Pair once with a 6-digit code, then your own devices can skip the tap."
+     },
+     {
+      "title": "Folder sync",
+      "text": "Keep a folder, like your camera photos, copied to your PC whenever both are nearby."
+     },
+     {
+      "title": "Share with a room",
+      "text": "Share files with everyone nearby. They scan a QR code and download in their browser, with no app needed."
+     },
+     {
+      "title": "Offline chat",
+      "text": "Quick messages to nearby devices, no internet needed."
+     },
+     {
+      "title": "Phone screen on your PC",
+      "text": "Mirror your phone's screen, with sound, to a window on your PC."
+     },
+     {
+      "title": "No shared Wi-Fi? Connect directly",
+      "text": "The PC or phone starts its own small network, and the other device scans a code to join."
+     }
+    ],
+    "install": {
+     "windows": [
+      "Download the Windows installer above.",
+      "Run it. If Windows says it protected your PC, click More info, then Run anyway (the installer isn't code-signed yet).",
+      "Allow administrator access once, so the installer can let your phone reach the PC through Windows Firewall."
+     ],
+     "android": [
+      "Download the APK above, in your phone's browser.",
+      "Open it and allow Install unknown apps for your browser or Files app when Android asks.",
+      "Already have an older Nearbox? Uninstall it first. Until the app gets its permanent signing key, a new version can't install over an old one. Uninstalling clears settings and trusted devices, but your received files stay in Downloads/Nearbox."
+     ]
+    },
+    "usage": [
+     "Open Nearbox on both devices, on the same Wi-Fi. They find each other in a few seconds.",
+     "Pick the device, then drop files or folders on the window (PC), or tap Files, Photos or Folder (phone).",
+     "The first time, both screens show the same 6-digit code. Check it matches, then tap Accept on the receiving side. Tick Remember this device to skip the code next time.",
+     "Received files go to Downloads/Nearbox. Nothing is ever overwritten: a repeat send arrives as `photo (1).jpg`.",
+     "To show your phone's screen on the PC, tap Screen on the phone and pick the PC. The PC can watch but not control the phone."
+    ]
+   }
+  ],
+  [
+   "pc-health-assistant",
+   {
+    "name": "PC Health Assistant",
+    "tagline": "A lightweight, private Windows maintenance app.",
+    "description": "See your PC's health at a glance, clean junk, find duplicates and large files, manage startup apps and installed software, and check drives, battery, network and Windows security.\n\nWorks fully offline. Nothing is removed until you confirm, and removals go to the Recycle Bin or quarantine.",
+    "color": "#3B6FE0",
+    "order": 4,
+    "version": "0.1.0",
+    "filePrefix": "PCHealthAssistant",
+    "requirements": {
+     "windows": "Windows 10 or 11"
+    },
+    "features": [
+     {
+      "title": "Dashboard",
+      "text": "An explainable health score, live CPU and memory charts, and one-click Scan My PC."
+     },
+     {
+      "title": "Storage Analyzer",
+      "text": "A treemap you can drill down into."
+     },
+     {
+      "title": "Duplicate Finder",
+      "text": "Exact duplicates, plus similar photos, documents and videos."
+     },
+     {
+      "title": "Junk Cleaner and Browser Cleaner",
+      "text": "Saved passwords, cookies and history are protected."
+     },
+     {
+      "title": "Startup Manager and Software Manager",
+      "text": "Control what starts with Windows and what is installed."
+     },
+     {
+      "title": "More tools",
+      "text": "Large Files finder, RAM Monitor, Disk Health (SMART), Speed Optimizer and Windows Maintenance."
+     },
+     {
+      "title": "Small and private",
+      "text": "A single native app of about 10 MB, with no telemetry and no account."
+     }
+    ],
+    "install": {
+     "windows": [
+      "Download the Windows installer above.",
+      "Run it. The app isn't code-signed yet, so Windows SmartScreen shows a warning: click More info, then Run anyway.",
+      "Prefer no install? Download the portable zip instead, unzip it and run the app."
+     ]
+    },
+    "usage": [
+     "Open the app and click Scan My PC on the Dashboard.",
+     "Review each section's findings.",
+     "Confirm what to clean. Nothing is removed until you do."
+    ]
+   }
+  ],
+  [
+   "tapeline",
+   {
+    "name": "Tapeline",
+    "tagline": "A calm voice recorder for Windows.",
+    "description": "Record, go back over a bad line and record it again, then trim, delete, change pitch and tone, and save with just a name. Recordings are saved as WAV files in `Documents\\Tapeline Recordings`.",
+    "color": "#B45309",
+    "order": 6,
+    "filePrefix": "Tapeline",
+    "requirements": {
+     "windows": "Windows, 64-bit, with a microphone"
+    },
+    "features": [
+     {
+      "title": "Seek-back re-record",
+      "text": "Back 5 s, or a click on the waveform, marks a point. Recording resumes from there and the rest is cut."
+     },
+     {
+      "title": "Editor",
+      "text": "Trim to a selection, delete a selection, undo and zoom."
+     },
+     {
+      "title": "Pitch and tone",
+      "text": "Shift pitch in semitones without changing speed, with tone presets plus bass, presence and treble."
+     },
+     {
+      "title": "Save with a name",
+      "text": "Type a name and press Enter, and a fresh recording screen comes back."
+     },
+     {
+      "title": "Mini mode",
+      "text": "A tiny always-on-top bar with record, pause, go back and finish, which doesn't steal focus."
+     },
+     {
+      "title": "Global shortcuts",
+      "text": "Ctrl+Alt+R record or pause, Ctrl+Alt+T go back, Ctrl+Alt+S finish, Ctrl+Alt+M mini mode."
+     }
+    ],
+    "install": {
+     "windows": [
+      "Download the Windows installer above and double-click it. It installs just for you, with no administrator password.",
+      "If Windows says Windows protected your PC (the app isn't signed), choose More info, then Run anyway.",
+      "Open Tapeline from the Start menu or the desktop.",
+      "Allow microphone access. If nothing records, turn on Settings > Privacy & security > Microphone > Let desktop apps access your microphone."
+     ]
+    },
+    "usage": [
+     "Press R to record.",
+     "Press Backspace to go back over a bad line and record it again.",
+     "Press Enter to finish and open the editor.",
+     "Press Enter again to save."
+    ],
+    "version": "1.0.0"
+   }
+  ]
+ ],
+ "files": [
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Cadence-Portable-1.4.1.zip",
+   "path": "windows/Cadence-Portable-1.4.1.zip",
+   "size": 21452347
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Cadence-Setup-1.4.1.exe",
+   "path": "windows/Cadence-Setup-1.4.1.exe",
+   "size": 17515728
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Lumora-Portable-1.1.0.exe",
+   "path": "windows/Lumora-Portable-1.1.0.exe",
+   "size": 134765258
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Lumora-Setup-1.1.0.exe",
+   "path": "windows/Lumora-Setup-1.1.0.exe",
+   "size": 166592283
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Nearbox-Setup-0.5.4.exe",
+   "path": "windows/Nearbox-Setup-0.5.4.exe",
+   "size": 2599202
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "PCHealthAssistant-0.1.0-SHA256SUMS.txt",
+   "path": "windows/PCHealthAssistant-0.1.0-SHA256SUMS.txt",
+   "size": 203
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "PCHealthAssistant-0.1.0-portable.zip",
+   "path": "windows/PCHealthAssistant-0.1.0-portable.zip",
+   "size": 7419090
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "PCHealthAssistant-Setup-0.1.0.exe",
+   "path": "windows/PCHealthAssistant-Setup-0.1.0.exe",
+   "size": 5503244
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Tapeline-1.0.0-SHA256SUMS.txt",
+   "path": "windows/Tapeline-1.0.0-SHA256SUMS.txt",
+   "size": 91
+  },
+  {
+   "platform": "windows",
+   "slug": null,
+   "name": "Tapeline-Setup-1.0.0.exe",
+   "path": "windows/Tapeline-Setup-1.0.0.exe",
+   "size": 96819849
+  },
+  {
+   "platform": "android",
+   "slug": null,
+   "name": "Cadence-1.4.1.apk",
+   "path": "android/Cadence-1.4.1.apk",
+   "size": 63669456
+  },
+  {
+   "platform": "android",
+   "slug": null,
+   "name": "Nearbox-0.5.4.apk",
+   "path": "android/Nearbox-0.5.4.apk",
+   "size": 3826850
+  }
+ ]
+}
